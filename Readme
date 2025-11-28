@@ -1,0 +1,33 @@
+# PizzaStore API with EF Core SQLite Database
+
+This is a Minimal API application using Entity Framework Core with SQLite database.
+
+## Features
+
+- CRUD operations for Pizza entities
+- Swagger/OpenAPI documentation
+- SQLite database with migrations
+
+## Endpoints
+
+- `GET /` - Welcome message
+- `GET /pizzas` - Get all pizzas
+- `GET /pizza/{id}` - Get pizza by ID
+- `POST /pizza` - Create new pizza
+- `PUT /pizza/{id}` - Update pizza
+- `DELETE /pizza/{id}` - Delete pizza
+
+## Database Setup
+
+The application uses Entity Framework Core with SQLite. The database file `Pizzas.db` will be created automatically.
+
+### Migrations
+
+To create and apply migrations:
+
+```bash
+# Create new migration
+dotnet ef migrations add MigrationName
+
+# Apply migration to database
+dotnet ef database update
