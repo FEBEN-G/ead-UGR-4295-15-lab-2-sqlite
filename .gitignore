@@ -1,0 +1,30 @@
+# .NET build outputs
+bin/
+obj/
+
+# Runtime data
+publish/
+
+# VS Code
+.vscode/
+
+# User files
+*.user
+*.suo
+
+# Build results
+[Dd]ebug/
+[Dd]ebugPublic/
+[Rr]elease/
+[Rr]eleases/
+x64/
+x86/
+[Aa][Rr][Mm]/
+[Aa][Rr][Mm]64/
+bld/
+[Bb]in/
+[Oo]bj/
+[Oo]ut/
+msbuild.log
+msbuild.err
+msbuild.wrn
